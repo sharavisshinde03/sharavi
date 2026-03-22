@@ -11,5 +11,6 @@
 }
 
 body {
-  @apply bg-slate-50 text-slate-900 antialiased;
+  background-color: #f5f6fa;
+  font-family: system-ui, sans-serif;
 }

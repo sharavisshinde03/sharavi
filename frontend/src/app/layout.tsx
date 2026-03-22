@@ -1,11 +1,4 @@
-import type { Metadata } from "next";
 import "./globals.css";
-
-export const metadata: Metadata = {
-  title: "Atlas AI Command Center",
-  description: "Atlas Skilltech University Command Center",
-};
-
 export default function RootLayout({
   children,
 }: {
@@ -13,7 +6,9 @@ export default function RootLayout({
 }) {
   return (
     <html lang="en">
-      <body className="min-h-screen antialiased">{children}</body>
+      <body>
+        {children}
+      </body>
     </html>
   );
 }
